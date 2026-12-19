@@ -1,0 +1,4 @@
+git add .
+git commit -m "Initial Imperial Player v1.0"
+git remote add origin https://github.com/RemmyMushi/ImperialPlayer
+git push -u origin main
